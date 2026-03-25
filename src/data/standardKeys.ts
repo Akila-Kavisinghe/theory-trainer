@@ -170,16 +170,6 @@ export function pickRandomStartNote(
 }
 
 /**
- * Order of sharps as they appear in key signatures.
- */
-const ORDER_OF_SHARPS = ['F', 'C', 'G', 'D', 'A', 'E', 'B'];
-
-/**
- * Order of flats as they appear in key signatures.
- */
-const ORDER_OF_FLATS = ['B', 'E', 'A', 'D', 'G', 'C', 'F'];
-
-/**
  * Key signature data for the 12 standard major keys.
  */
 const KEY_SIGNATURE_MAP: Record<string, { sharps?: string[]; flats?: string[] }> = {

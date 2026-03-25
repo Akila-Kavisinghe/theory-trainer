@@ -8,7 +8,6 @@
 import { useState, useEffect, useRef } from 'react';
 import {
   formatPatternSpaced,
-  generateRandomNote,
   applyPattern,
 } from '../utils/stepCalculator';
 import {

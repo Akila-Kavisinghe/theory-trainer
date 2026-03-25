@@ -19,8 +19,6 @@ import {
 import {
   ORDER_OF_SHARPS,
   ORDER_OF_FLATS,
-  CIRCLE_OF_FIFTHS_SHARP_SIDE,
-  CIRCLE_OF_FIFTHS_FLAT_SIDE,
 } from '../data/accidentalDrillData';
 import { useStandardKeyMode } from '../context/StandardKeyModeContext';
 import { ScoreTracker } from './ScoreTracker';

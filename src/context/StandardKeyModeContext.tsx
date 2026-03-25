@@ -9,7 +9,6 @@ import {
   useContext,
   useMemo,
   useState,
-  useEffect,
   type ReactNode,
 } from 'react';
 import { STANDARD_MUSICIAN_ROOT_NAMES } from '../data/standardKeys';
